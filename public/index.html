@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Country Catalog</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Country Catalog</h1>
+  </header>
+
+  <main class="landing">
+    <section class="hero">
+      <img src="/images/globe.svg" alt="Globe with travel pins connected by a dotted route">
+      <h2>Country Catalog</h2>
+      <p>Keep track of the countries you know about, their capitals and must-see sites, and which ones you've visited.</p>
+    </section>
+
+    <section class="card">
+      <!-- Shown when logged out -->
+      <form id="loginForm" novalidate>
+        <h2 style="margin-top:0">Sign in</h2>
+        <label for="username">Username</label>
+        <input id="username" name="username" autocomplete="username" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <button class="btn block" type="submit">Sign In</button>
+        <div id="loginMessage" class="message" role="alert"></div>
+      </form>
+
+      <!-- Shown after a correct login -->
+      <div id="loggedIn" class="hidden">
+        <h2 style="margin-top:0">Welcome, <span id="whoami"></span>!</h2>
+        <p>You're signed in. Manage the country records below.</p>
+        <a class="btn block success" href="/countries">Maintain Country Records</a>
+        <button id="logoutBtn" class="btn secondary block" type="button">Log Out</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>

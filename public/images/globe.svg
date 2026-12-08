@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t">
+  <title id="t">Globe with travel pins</title>
+  <defs>
+    <radialGradient id="sea" cx="38%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#5fb3d9"/>
+      <stop offset="1" stop-color="#1d5f8a"/>
+    </radialGradient>
+    <clipPath id="ball"><circle cx="200" cy="200" r="150"/></clipPath>
+  </defs>
+  <circle cx="200" cy="360" r="0"/>
+  <ellipse cx="200" cy="370" rx="110" ry="12" fill="#000" opacity=".12"/>
+  <circle cx="200" cy="200" r="150" fill="url(#sea)"/>
+  <g clip-path="url(#ball)" fill="#7cc576" stroke="#5a9e55" stroke-width="2">
+    <path d="M95 110c25-20 60-25 80-10s10 35 30 45 20 40-5 50-45-5-55 15-35 10-50-10-25-60 0-90z"/>
+    <path d="M215 85c30-10 70 0 95 20s25 50 5 60-50-10-60 5-35 5-40-20 -20-55 0-65z"/>
+    <path d="M230 230c25-5 50 10 55 35s-15 55-40 60-35-20-35-45 0-45 20-50z"/>
+    <path d="M110 250c20-10 45 0 50 20s-10 35-30 35-35-10-35-30 5-20 15-25z"/>
+  </g>
+  <g clip-path="url(#ball)" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.5">
+    <ellipse cx="200" cy="200" rx="150" ry="50"/>
+    <ellipse cx="200" cy="200" rx="150" ry="100"/>
+    <line x1="50" y1="200" x2="350" y2="200"/>
+    <ellipse cx="200" cy="200" rx="50" ry="150"/>
+    <ellipse cx="200" cy="200" rx="100" ry="150"/>
+    <line x1="200" y1="50" x2="200" y2="350"/>
+  </g>
+  <circle cx="200" cy="200" r="150" fill="none" stroke="#123f5c" stroke-width="4"/>
+  <g>
+    <path d="M150 140c0-14 22-14 22 0 0 10-11 22-11 22s-11-12-11-22z" fill="#e4572e"/>
+    <circle cx="161" cy="140" r="4" fill="#fff"/>
+    <path d="M262 120c0-14 22-14 22 0 0 10-11 22-11 22s-11-12-11-22z" fill="#f3a712"/>
+    <circle cx="273" cy="120" r="4" fill="#fff"/>
+    <path d="M245 255c0-14 22-14 22 0 0 10-11 22-11 22s-11-12-11-22z" fill="#e4572e"/>
+    <circle cx="256" cy="255" r="4" fill="#fff"/>
+  </g>
+  <path d="M161 162 Q 220 90 273 142" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <path d="M273 142 Q 300 210 256 277" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="6 6"/>
+</svg>

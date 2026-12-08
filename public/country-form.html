@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Country | Country Catalog</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1><a href="/">Country Catalog</a></h1>
+    <button id="logoutBtn" class="btn secondary small" type="button">Log Out</button>
+  </header>
+
+  <main style="max-width:600px">
+    <form id="countryForm" class="card" novalidate>
+      <h2 id="formTitle" style="margin-top:0">Add Country</h2>
+      <!-- country_id is NOT a form field: the database creates it -->
+
+      <label for="country_name">Country name <span class="hint">(required, max 30)</span></label>
+      <input id="country_name" name="country_name" maxlength="30" required>
+
+      <label for="capital">Capital <span class="hint">(required, max 30)</span></label>
+      <input id="capital" name="capital" maxlength="30" required>
+
+      <label for="popular_site">Popular site <span class="hint">(required, max 50)</span></label>
+      <input id="popular_site" name="popular_site" maxlength="50" required>
+
+      <label for="population">Population <span class="hint">(whole number, 0 or more)</span></label>
+      <input id="population" name="population" type="number" min="0" step="1" inputmode="numeric" required>
+
+      <label for="visited">Visited? <span class="hint">(optional)</span></label>
+      <select id="visited" name="visited">
+        <option value="">— Not specified —</option>
+        <option value="Y">Y – Yes</option>
+        <option value="N">N – No</option>
+      </select>
+
+      <div id="formMessage" class="message" role="alert"></div>
+
+      <div style="display:flex; gap:0.6rem; margin-top:1.3rem">
+        <button id="saveBtn" class="btn success" type="submit">Add Country</button>
+        <a class="btn secondary" href="/countries">Cancel</a>
+      </div>
+    </form>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/country-form.js"></script>
+</body>
+</html>

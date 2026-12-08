@@ -1,0 +1,23 @@
+{
+  "name": "country-catalog",
+  "version": "1.0.0",
+  "description": "IS 401-style full-stack country catalog (Express + PostgreSQL)",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "db:setup": "node db/setup.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "pg": "^8.23.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
